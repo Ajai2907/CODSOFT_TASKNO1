@@ -1,0 +1,30 @@
+================================
+       WELCOME TO NUMBER GAME
+================================
+
+Guess a number between 1 and 100.
+You have 7 attempts.
+
+Enter your guess: 50
+Too low! Try again.
+Attempts remaining: 6
+
+Enter your guess: 75
+Too high! Try again.
+Attempts remaining: 5
+
+Enter your guess: 65
+Correct! You guessed the number.
+Attempts taken: 3
+Your score for this round: 50
+
+Do you want to play another round? (yes/no): no
+
+================================
+          FINAL RESULTS
+================================
+
+Total rounds won: 1
+Total score: 50
+
+Thank you for playing!
