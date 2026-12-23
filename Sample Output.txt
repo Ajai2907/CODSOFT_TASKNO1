@@ -1,0 +1,19 @@
+==================================
+     STUDENT GRADE CALCULATOR
+==================================
+
+Enter the number of subjects: 5
+
+Enter marks for Subject 1 (out of 100): 90
+Enter marks for Subject 2 (out of 100): 85
+Enter marks for Subject 3 (out of 100): 78
+Enter marks for Subject 4 (out of 100): 88
+Enter marks for Subject 5 (out of 100): 95
+
+==================================
+          RESULT SUMMARY
+==================================
+
+Total Marks: 436 / 500
+Average Percentage: 87.20%
+Grade: B
